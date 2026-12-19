@@ -1,0 +1,97 @@
+{
+  "task1": {
+    "split": "GroupShuffleSplit by first author, 80/20",
+    "n_train": 8081,
+    "n_test": 1919,
+    "results": {
+      "Baseline (train mean)": {
+        "MAE": 0.1988,
+        "RMSE": 0.2545,
+        "R2": -0.0024
+      },
+      "Random Forest": {
+        "MAE": 0.1773,
+        "RMSE": 0.2269,
+        "R2": 0.2031
+      },
+      "Hist Gradient Boosting": {
+        "MAE": 0.1721,
+        "RMSE": 0.2214,
+        "R2": 0.2415
+      }
+    },
+    "best": "Hist Gradient Boosting",
+    "leakage_experiments": {
+      "random split (not by author)": {
+        "MAE": 0.1597,
+        "RMSE": 0.2053,
+        "R2": 0.3119
+      },
+      "WITH leaky ratings_1..5 (WRONG)": {
+        "MAE": 0.0173,
+        "RMSE": 0.0277,
+        "R2": 0.9881
+      }
+    },
+    "feature_importance": {
+      "is_series": 0.015,
+      "year": 0.0084,
+      "g_contemporary": 0.007,
+      "title_len": 0.0051,
+      "g_childrens": 0.0047,
+      "g_graphic-novels": 0.0044,
+      "pages": 0.0034,
+      "g_humor": 0.002,
+      "g_poetry": 0.0017,
+      "n_genres": 0.0013,
+      "g_young-adult": 0.0013,
+      "g_horror": 0.0012,
+      "g_religion": 0.0012,
+      "g_romance": 0.0011,
+      "g_classics": 0.0009
+    }
+  },
+  "task2": {
+    "features": [
+      "g_biography",
+      "g_childrens",
+      "g_classics",
+      "g_contemporary",
+      "g_crime",
+      "g_dystopia",
+      "g_fantasy",
+      "g_graphic-novels",
+      "g_historical-fiction",
+      "g_history",
+      "g_horror",
+      "g_humor",
+      "g_mystery",
+      "g_non-fiction",
+      "g_paranormal",
+      "g_philosophy",
+      "g_poetry",
+      "g_religion",
+      "g_romance",
+      "g_science-fiction",
+      "g_self-help",
+      "g_thriller",
+      "g_young-adult",
+      "is_series",
+      "decade"
+    ],
+    "silhouette_by_k": {
+      "2": 0.142,
+      "3": 0.139,
+      "4": 0.1699,
+      "5": 0.1797,
+      "6": 0.1766,
+      "7": 0.2063,
+      "8": 0.2052,
+      "9": 0.2305,
+      "10": 0.2523
+    },
+    "best_k": 10,
+    "silhouette_kmeans": 0.2523,
+    "silhouette_random": -0.0167
+  }
+}

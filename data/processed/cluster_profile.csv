@@ -1,0 +1,11 @@
+cluster,n_books,top_genres,median_year,series_share,mean_rating
+0,789,"paranormal (100%), fantasy (95%), romance (77%)",2010.0,0.94,4.082
+1,1193,"mystery (97%), thriller (82%), crime (63%)",2005.0,0.61,3.951
+2,926,"non-fiction (98%), biography (41%), humor (16%)",2004.0,0.02,3.998
+3,1626,"contemporary (93%), romance (77%), young-adult (29%)",2010.0,0.45,3.9
+4,1572,"classics (57%), historical-fiction (57%), contemporary (15%)",1980.0,0.16,3.947
+5,726,"childrens (100%), young-adult (46%), classics (38%)",1986.0,0.42,4.117
+6,275,"dystopia (100%), science-fiction (71%), young-adult (67%)",2011.0,0.71,3.965
+7,2058,"fantasy (69%), young-adult (30%), science-fiction (25%)",2003.0,0.69,4.078
+8,298,"self-help (100%), non-fiction (97%), philosophy (20%)",2002.0,0.02,4.006
+9,537,"history (100%), non-fiction (74%), biography (32%)",2001.0,0.07,4.049
